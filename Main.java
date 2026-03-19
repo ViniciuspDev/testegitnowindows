@@ -8,12 +8,12 @@ public class Main {
         Scanner sc = new Scanner(System.in);
         int num1 = sc.nextInt();
         System.out.println("Digite outro número: ");
-        Scanner sc2 = new Scanner(System.in);
-        int num2 = sc2.nextInt();
+        Scanner sc1 = new Scanner(System.in);
+        int num2 = sc.nextInt();
 
         System.out.println("Escolha uma operação: 1.soma , 2.subtração , 3.multiplicação , 4.divisão");
-        Scanner sc3 = new Scanner(System.in);
-        int op = sc3.nextInt();
+        Scanner sc2 = new Scanner(System.in);
+        int op = sc.nextInt();
 
         if (op == 1) {
             System.out.println("A soma de " + num1 + " e " + num2 + " é igual a : " + (num1 + num2));
@@ -31,8 +31,8 @@ public class Main {
             System.out.println("Você digitou valores inválidos, encerrando o sistema.");
         }
         sc.close();
+        sc1.close();
         sc2.close();
-        sc3.close();
 
     }
 }
